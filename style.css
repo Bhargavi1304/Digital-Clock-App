@@ -1,0 +1,35 @@
+body {
+            background-color: #000;
+            color: lime;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            border: 3px solid lime;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px lime;
+        }
+
+        #clock {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .start { background-color: green; color: white; }
+        .stop { background-color: red; color: white; }
+        .format { background-color: blue; color: white; }
